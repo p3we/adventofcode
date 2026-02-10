@@ -1,0 +1,132 @@
+[package]
+name = "aoc"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "aoc-01"
+path = "src/01/main.rs"
+bench = false
+
+[[bin]]
+name = "aoc-02"
+path = "src/02/main.rs"
+bench = false
+
+[[bin]]
+name = "aoc-03"
+path = "src/03/main.rs"
+bench = false
+
+[[bin]]
+name = "aoc-04"
+path = "src/04/main.rs"
+bench = false
+
+[[bin]]
+name = "aoc-05"
+path = "src/05/main.rs"
+bench = false
+
+[[bin]]
+name = "aoc-06"
+path = "src/06/main.rs"
+bench = false
+
+[[bin]]
+name = "aoc-07"
+path = "src/07/main.rs"
+bench = false
+
+[[bin]]
+name = "aoc-08"
+path = "src/08/main.rs"
+bench = false
+
+[[bin]]
+name = "aoc-09"
+path = "src/09/main.rs"
+bench = false
+
+[[bin]]
+name = "aoc-10"
+path = "src/10/main.rs"
+bench = false
+
+[[bin]]
+name = "aoc-11"
+path = "src/11/main.rs"
+bench = false
+
+[[bin]]
+name = "aoc-12"
+path = "src/12/main.rs"
+bench = false
+
+[[bin]]
+name = "aoc-13"
+path = "src/13/main.rs"
+bench = false
+
+[[bin]]
+name = "aoc-14"
+path = "src/14/main.rs"
+bench = false
+
+[[bin]]
+name = "aoc-15"
+path = "src/15/main.rs"
+bench = false
+
+[[bin]]
+name = "aoc-16"
+path = "src/16/main.rs"
+bench = false
+
+[[bin]]
+name = "aoc-17"
+path = "src/17/main.rs"
+bench = false
+
+[[bin]]
+name = "aoc-18"
+path = "src/18/main.rs"
+bench = false
+
+[[bin]]
+name = "aoc-19"
+path = "src/19/main.rs"
+bench = false
+
+[[bin]]
+name = "aoc-20"
+path = "src/20/main.rs"
+bench = false
+
+[[bin]]
+name = "aoc-21"
+path = "src/21/main.rs"
+bench = false
+
+[[bin]]
+name = "aoc-22"
+path = "src/22/main.rs"
+bench = false
+
+[[bin]]
+name = "aoc-23"
+path = "src/23/main.rs"
+bench = false
+
+[[bin]]
+name = "aoc-24"
+path = "src/24/main.rs"
+bench = false
+
+[[bin]]
+name = "aoc-25"
+path = "src/25/main.rs"
+bench = false
+
+[dependencies]
+itertools = "0.14.0"
